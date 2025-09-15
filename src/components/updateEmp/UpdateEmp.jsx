@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react'
 import { useLocation, useNavigate, useParams } from 'react-router-dom'
 import CRUD_OP from '../services/Employee.services'
-import './Update.css'
+import './update.css'
 import Navbar from '../navbar/Navbar'
 
 
